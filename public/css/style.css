@@ -1,0 +1,379 @@
+/* Estilo para el título de la página */
+.page-title-section {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+.grid-container-3x3 div img{
+    width: 320px;
+    height: 170px;
+}
+.page-title-section h2 {
+    font-size: 2.2rem;
+    color: #f9fafb;
+    margin-bottom: 0.5rem;
+}
+
+.page-title-section p {
+    font-size: 1.1rem;
+    color: #9ca3af;
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.content-section {
+    background-color: #1f2937;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #374151;
+    margin-bottom: 3rem;
+}
+
+.content-section h3 {
+    margin-top: 0;
+    color: #f3f4f6;
+    border-bottom: 1px solid #374151;
+    padding-bottom: 0.75rem;
+}
+
+.content-section p {
+    line-height: 1.7;
+    color: #d1d5db;
+}
+
+/* Estilos para la sección de Equipo (Acerca de) */
+.team-section h3 {
+    text-align: center;
+    font-size: 1.8rem;
+    color: #f3f4f6;
+    margin-bottom: 2rem;
+}
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 1.5rem;
+}
+
+.team-member {
+    background-color: #1f2937;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    padding: 1.5rem;
+    text-align: center;
+}
+
+.team-photo-placeholder img{
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin: 0 auto 1rem;
+}
+
+.team-member h4 {
+    margin: 0 0 0.25rem 0;
+    font-size: 1.2rem;
+    color: #f9fafb;
+}
+
+.team-member .team-title {
+    color: #9ca3af;
+    font-size: 0.9rem;
+}
+
+/* Estilos para la página de Contacto */
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1.5fr;
+    gap: 2.5rem;
+    background-color: #1f2937;
+    padding: 2rem;
+    border-radius: 8px;
+    border: 1px solid #374151;
+}
+
+.contact-info h3, .contact-form-container h3 {
+    margin-top: 0;
+    color: #f3f4f6;
+    border-bottom: 1px solid #374151;
+    padding-bottom: 0.75rem;
+    margin-bottom: 1.5rem;
+}
+
+.contact-info p {
+    line-height: 1.7;
+    color: #d1d5db;
+}
+.contact-info strong {
+    color: #f9fafb;
+}
+
+.form-group {
+    margin-bottom: 1.5rem;
+}
+
+.contact-form label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-weight: 500;
+    color: #d1d5db;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 0.75rem;
+    background-color: #111827;
+    border: 1px solid #374151;
+    border-radius: 6px;
+    color: #f3f4f6;
+    font-size: 1rem;
+    box-sizing: border-box;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: none;
+    border-color: #4f46e5;
+    box-shadow: 0 0 0 3px rgba(79, 70, 229, 0.5);
+}
+
+.button-submit {
+    display: inline-block;
+    width: 100%;
+    padding: 0.8rem 1.5rem;
+    background-color: #4f46e5;
+    color: #ffffff;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.button-submit:hover {
+    background-color: #4338ca;
+}
+
+/* Responsividad para layout de contacto */
+@media (max-width: 820px) {
+    .contact-layout {
+        grid-template-columns: 1fr;
+        gap: 3rem;
+    }
+}
+body {
+    font-family: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, "Noto Sans", sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    margin: 0;
+    background-color: #111827;
+    color: #d1d5db;
+}
+
+/*------------------------------------------------------------------
+[Encabezado]
+*/
+.site-header {
+    background-color: #1f2937;
+    padding: 1.5rem 2rem;
+    border-bottom: 1px solid #374151;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.header-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.site-logo h1 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: #f9fafb;
+}
+
+.site-nav {
+    display: flex;
+    align-items: center;
+    gap: 1.5rem;
+}
+
+.site-nav a {
+    text-decoration: none;
+    color: #9ca3af;
+    font-weight: 500;
+    font-size: 0.95rem;
+    transition: color 0.3s ease;
+}
+
+.site-nav a:hover {
+    color: #f9fafb;
+}
+
+.site-nav a.button-login {
+    background-color: #4f46e5;
+    color: #ffffff;
+    padding: 0.6rem 1.2rem;
+    border-radius: 6px;
+    transition: background-color 0.3s ease;
+}
+
+.site-nav a.button-login:hover {
+    background-color: #4338ca;
+    color: #ffffff;
+}
+
+.main-content {
+    max-width: 1200px;
+    margin: 2rem auto;
+    padding: 0 2rem;
+}
+
+.welcome-section,
+.news-section,
+.gallery-section {
+    text-align: center;
+    margin-bottom: 4rem;
+}
+
+.welcome-section h2 {
+    font-size: 2.2rem;
+    color: #f9fafb;
+    margin-bottom: 0.5rem;
+}
+
+.welcome-section p {
+    font-size: 1.1rem;
+    color: #9ca3af;
+}
+
+.news-section h3,
+.gallery-section h3 {
+    font-size: 1.8rem;
+    color: #f3f4f6;
+    margin-bottom: 2rem;
+    border-bottom: 1px solid #374151; 
+    display: inline-block;
+    padding-bottom: 0.5rem;
+}
+
+/*
+[Estructuras de Grid]
+*/
+.grid-container-2x2 {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1.5rem;
+}
+
+.grid-container-3x3 {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 1.5rem;
+}
+
+.grid-item {
+    min-height: 200px;
+    border-radius: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    font-weight: 600;
+    background-color: #1f2937;
+    color: #f9fafb;
+    border: 1px solid #374151;
+    transition: border-color 0.3s ease, transform 0.3s ease;
+}
+
+.grid-item:hover {
+    border-color: #4f46e5;
+    transform: translateY(-4px); 
+}
+
+@media (max-width: 768px) {
+    .header-container {
+        flex-direction: column;
+        gap: 1rem;
+    }
+
+    .grid-container-2x2 {
+        grid-template-columns: 1fr; 
+    }
+
+    .grid-container-3x3 {
+        grid-template-columns: repeat(2, 1fr); 
+    }
+
+    .welcome-section h2 { font-size: 1.8rem; }
+    .news-section h3, .gallery-section h3 { font-size: 1.5rem; }
+}
+
+@media (max-width: 480px) {
+    .site-header {
+        padding: 1rem;
+    }
+
+    .site-nav {
+        flex-direction: column;
+        width: 100%;
+        gap: 0.5rem;
+    }
+
+    .site-nav a {
+        width: 100%;
+        text-align: center;
+        padding: 0.5rem;
+    }
+
+    .site-nav a.button-login {
+        padding: 0.8rem;
+    }
+
+    .grid-container-3x3 {
+        grid-template-columns: 1fr;
+    }
+
+    .main-content {
+        margin: 1rem auto;
+        padding: 0 1rem;
+    }
+}
+.notice-container{
+    display: flex;
+    padding: 18px;
+    text-align: left;
+    flex-direction: row;
+    justify-content: space-between;
+}
+.text-container h2{
+    font-size: 1.2rem;
+    margin: 0;
+    padding: 0;
+    margin-bottom: 12px;
+}
+.text-container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: left;
+    text-align: left;
+}
+.text-container p{
+    font-size: 0.9rem;
+    margin: 0;
+    padding: 0;
+}
+.not-img-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-left: 16px;
+}
+.not-img-container img{
+    max-width: 200px;
+}
